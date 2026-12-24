@@ -7,7 +7,6 @@ A demo application for buying and redeeming gift codes (game keys and balance vo
 | **Name** | Haidar Wahyu Yasari |
 | **Student ID (NIM)** | F1D02410114 |
 | **Repository** | https://github.com/HaidarW25/GiftCodeGEN |
-| **Course** | Cryptography and Information Security (MKL1304132), Informatics Engineering, University of Mataram |
 
 This is a simulation for a course assignment. It is not an official store and is not connected to Steam or any game publisher. No real payments are made, and all activation keys are samples.
 
