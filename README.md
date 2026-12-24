@@ -62,7 +62,6 @@ docs/       design notes, diagram, and screenshots
 examples/   sample input and output
 database/   table schema
 lib/        MySQL driver
-paper/      conference paper (PDF)
 ```
 
 ## Requirements
